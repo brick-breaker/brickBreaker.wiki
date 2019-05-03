@@ -9,4 +9,4 @@ From there the information is moved into the movePaddle method where the movemen
 The ball moves because we use setters and getters in the ball class and call them in the BrickBreakerGame Class, where they are implemented inside the method Tick. 
 
 ## The Timer
-The method tick as mentioned before calls on the the data and then moves the ball based on the data and collision statements to keep the ball within the bounds. For more on the collisions, click [here]().
+The method tick as mentioned before calls on the the data and then moves the ball based on the data and collision statements to keep the ball within the bounds. For more on the collisions, click [here](https://github.com/brick-breaker/brickBreaker/wiki/Collisions).
