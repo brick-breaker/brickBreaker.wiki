@@ -8,7 +8,7 @@ This [link](https://github.com/brick-breaker/brickBreaker/wiki/Movement) will ta
 timer and made our ball and paddle move.
 
 ## Scoring
-This [link]() will take you to our scoring page to explain how we created scoring within our program. 
+This [link](https://github.com/brick-breaker/brickBreaker/wiki/Scoring) will take you to our scoring page to explain how we created scoring within our program. 
 
 
 
